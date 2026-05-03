@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+logs/
+otp_codes.txt
+dependency-reduced-pom.xml
+.idea/
+*.iml
+*.iws
+*.ipr
